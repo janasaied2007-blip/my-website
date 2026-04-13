@@ -278,6 +278,31 @@ main {
 }
 
 
+@media (max-width: 600px) {
+    table {
+        width: 100%;
+        font-size: 13px;
+    }
+    
+    th, td {
+        padding: 8px 6px;
+    }
+    
+    .course-layout {
+        flex-direction: column;
+    }
+    
+    .courses-layout img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+}
+
 
 
 
