@@ -1,0 +1,283 @@
+*{
+    padding: 0; 
+    margin: 0% ;
+}
+
+body{
+  
+    font-family: Arial, Helvetica;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+
+}
+header{
+          background-color: #1a3c5e;
+         padding: 18px; 
+         
+}
+ 
+nav ul {
+         list-style: none;
+         display:flex;
+         justify-content: space-between; 
+         height: 30px; 
+         flex-wrap: wrap ;
+}
+
+nav ul li a {
+
+    text-decoration: none;
+    font-size: 18px ;
+    font-weight:500 ;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(247, 246, 246);
+    transition: 0.4s ease;
+
+}
+
+nav ul li a:hover{
+          color : #8d8a96;
+}
+
+
+footer {
+    background-color: #1a3c5e;
+    color: white;
+     text-align: center;
+    padding: 16px;
+    margin-top: 40px;
+}
+
+main {
+     padding: 60px 40px;
+     margin:0 auto;
+    font-weight: 700;
+    letter-spacing: 1px;
+    flex: 1;  
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap:50px;
+    
+
+}
+ 
+ main img {
+    width: 400px;
+    max-width: 45%;
+    border-radius: 30px;
+    object-fit : cover;
+    mix-blend-mode : multiply;
+    
+
+}
+
+    
+main .button {
+    text-decoration: none;
+    font-size:23px;
+    font-family:  Helvetica ;
+    background-color: #1a3c5e;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    margin-top: 16px;
+
+
+
+
+}  
+main .button:hover {
+    color:#1a3c5e; 
+    transform: scale(1.05); 
+    background-color: #70a6fd
+
+}
+main p{
+    font-weight: 600;
+    font-size: 24px;
+    font-family: sans-serif;
+    letter-spacing: 2px;
+    line-height: 30px ;
+    
+}
+
+@media (max-width: 600px) {
+
+  main {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center; 
+  }
+  
+  main  .button{
+    display:inline-block;
+    font-size: 20px;
+    width:auto;
+    padding: 12px 24px ;
+    min-width: 200px;
+    margin: 20px auto;
+
+  }
+  main img {
+    max-width: 60%; 
+    width: auto;
+  }
+
+  nav ul { 
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+    justify-content:center ;
+
+  }
+  main h1 { font-size: 28px; }
+main p { font-size: 18px; line-height: 1.4; } 
+  
+}
+
+main h {
+    font-family: 'Franklin Gothic Medium';
+    font-size: 60px;
+    font-weight: 700;
+
+}
+main p {
+    font-family: 'Roboto', Ox ;
+}
+
+
+
+table{
+    width:80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th{
+     background-color:  #1a3c5e;
+     color: #f5f5f5;
+     font-family:   sans-serif;
+     padding: 12px 16px;
+     text-align: left;
+
+}
+
+td{
+       
+    padding: 10px;
+    border-bottom: 1px solid  #4a2727;
+    transition: background-color 0.3s ease;
+
+}
+
+tr:hover {
+    background-color: #bfb9b9 ;
+}
+
+.courses-layout {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.courses-layout img {
+    width: 550px;
+    border-radius: 60px;
+}
+
+
+table:hover, .courses-layout img:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+table, .courses-layout img {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+form{
+        display: flex;
+        flex-direction: column;
+        width: 400px ;
+        gap:10px;
+        margin: 20px auto ;
+        font-weight: 900;
+}
+
+main h1{
+          font-weight: 700;
+          font-family: Helvetica, sans-serif;
+
+}
+
+
+label{
+    font-family: sans-serif;
+    font-size:19px;
+    color:#35021f;
+}
+
+input,textarea {
+
+              padding: 6px;
+              margin:2px;
+              color:#29254c;
+              border:2px solid rgb(9, 10, 10);
+              font-size: 15px;
+              border-radius: 12px;
+
+}
+
+textarea{
+    height: 40px;
+}
+
+button{
+          background-color: rgb(73, 101, 153);
+          color: #f5f5f5;
+          font-size: 16px;
+          cursor: pointer;
+          padding:12px;
+          border-radius: 16px;
+}
+
+button:hover{
+    background-color:#e8a020;
+     color: #1a3c5e;
+}
+
+button:active{
+    transform: scale(0.95);
+    box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+main img {
+    width: 300px;
+    display: block;
+    margin:  20px auto;
+}
+
+
+
+main {
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateX(20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+
+
+
+
